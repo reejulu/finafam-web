@@ -1,0 +1,17 @@
+# FinaFam · web informativa
+
+Repositorio público exclusivamente para páginas informativas de FinaFam. El código y los datos financieros de la aplicación **no están aquí**.
+
+## Estado: preparado, NO PUBLICAR AÚN
+
+Antes de activar GitHub Pages, sustituir en `privacidad.html` y `soporte.html` los marcadores `[RESPONSABLE_O_DESARROLLADOR]` y `[CORREO_DE_SOPORTE]`, y confirmar que las declaraciones describen fielmente la versión enviada a las tiendas. La app almacena movimientos localmente; permite compartir copias cifradas `.fincopy` bajo control del usuario. Si se añaden SDK de publicidad o análisis, actualizar la política.
+
+## Publicación
+
+Desde **Settings → Pages**, seleccionar **Deploy from a branch → main → /(root) → Save**. Comprobar la web y la política públicamente antes de proporcionar las URL en las tiendas:
+
+- https://reejulu.github.io/finafam-web/
+- https://reejulu.github.io/finafam-web/privacidad.html
+- https://reejulu.github.io/finafam-web/soporte.html
+
+Google Play exige una política de privacidad accesible tanto en la ficha como dentro de la app. Comprobar el enlace integrado en FinaFam antes de su envío. 
