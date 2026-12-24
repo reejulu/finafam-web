@@ -4,7 +4,7 @@ Repositorio público exclusivamente para páginas informativas de FinaFam. El c�
 
 ## Estado: preparado, NO PUBLICAR AÚN
 
-Antes de activar GitHub Pages, sustituir en `privacidad.html` y `soporte.html` los marcadores `[RESPONSABLE_O_DESARROLLADOR]` y `[CORREO_DE_SOPORTE]`, y confirmar que las declaraciones describen fielmente la versión enviada a las tiendas. La app almacena movimientos localmente; permite compartir copias cifradas `.fincopy` bajo control del usuario. Si se añaden SDK de publicidad o análisis, actualizar la política.
+Contacto de soporte confirmado: `finafam.soporte@gmail.com`. Antes de activar GitHub Pages, sustituir en `privacidad.html` el marcador `[RESPONSABLE_O_DESARROLLADOR]` y confirmar que las declaraciones describen fielmente la versión enviada a las tiendas. La app almacena movimientos localmente; permite compartir copias cifradas `.fincopy` bajo control del usuario. Si se añaden SDK de publicidad o análisis, actualizar la política.
 
 ## Publicación
 
