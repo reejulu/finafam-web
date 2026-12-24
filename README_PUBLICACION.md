@@ -15,3 +15,7 @@ Desde **Settings → Pages**, seleccionar **Deploy from a branch → main → /(
 - https://reejulu.github.io/finafam-web/soporte.html
 
 Google Play exige una política de privacidad accesible tanto en la ficha como dentro de la app. Comprobar el enlace integrado en FinaFam antes de su envío. 
+
+## Idiomas de la aplicación
+
+La web dispone de versiones HTML independientes para los siete idiomas admitidos en FinaFam: español (raíz), inglés (`/en/`), francés (`/fr/`), alemán (`/de/`), italiano (`/it/`), neerlandés (`/nl/`) y portugués (`/pt/`). En todas las páginas hay un selector de idioma sin JavaScript ni cookies. El selector mantiene la sección actual. Cada idioma contiene Inicio, Privacidad y Soporte. Las versiones locales de privacidad conservan el aviso de revisión legal pendiente.
